@@ -33,9 +33,6 @@ There are 5 phases for each players turn: stockpile, draw, play, combat and end
 - have an effect that is resolved ones the plot is played
 - have a piece of art depicting the plot. this must reflect the theme of the card
 
-##UML diagrams: 
-[initial class diagrams](https://github.com/bramreth/project-cabal/blob/master/Class_Diagram.PNG)
-
 ##Further concepts:
 resource tax, taking damage for having too many cards in hand/no maximum hand size.
 
